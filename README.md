@@ -2,6 +2,6 @@
 
 This is my first Git and GitHub demonstration.
 
-I am learning version control using Git.
+I am learning version control using VS Code.
 
-Welcome to my GitHub repository.
+
